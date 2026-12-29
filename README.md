@@ -1,10 +1,16 @@
 # atlas-106-hanaguitar
 
-Physically modeled offset electric guitar (P90 + humbucker topologies)
+**Offset strings** · Change pickup and tone circuits on a guitar.
+
+![Atlas 106 Offset strings CLAP editor with Pick, Pickup, Double and Tone controls](docs/screenshot.png)
+
+[More in Keys and strings](https://github.com/offlineartisan/gedk-atlas#keys-and-strings) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Hanamauer/HanaGuitar](https://github.com/Hanamauer/HanaGuitar) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Physically modeled offset electric guitar (P90 + humbucker topologies)
 
 ## Download (Linux & macOS CLAP)
 
