@@ -1,6 +1,6 @@
 [package]
 name = "atlas-106-hanaguitar"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Physically modeled offset electric guitar (P90 + humbucker topologies)"
